@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+
+SCRIPT_DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
+
+set -e
+
+mkdir -p ~/.config
+
+ln -fns "${SCRIPT_DIR}/.config/nvim" ~/.config/nvim

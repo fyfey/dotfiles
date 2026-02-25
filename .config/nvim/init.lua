@@ -17,7 +17,7 @@ require("stuart.plugins.lsp-signature")
 -- require("stuart.plugins.lsp.lspconfig")
 -- require("stuart.plugins.lsp.null-ls")
 require("stuart.plugins.oil")
--- require("stuart.plugins.go-nvim")
+require("stuart.plugins.go-nvim")
 
 vim.diagnostic.config({
     float = {

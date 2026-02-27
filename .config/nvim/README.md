@@ -1,5 +1,11 @@
 
+## Markview
 
+To enable code block code formatting, ensure treesitter parsers are installed:
+
+```vim
+:TSInstall markdown markdown_inline html latex yaml
+```
 
 ## LSP
 

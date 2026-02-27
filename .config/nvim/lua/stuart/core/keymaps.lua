@@ -26,6 +26,9 @@ keymap.set("n", "<leader>p", "<cmd>r !pbpaste<CR>")
 -- keymap.set("v", "<leader>y", '<cmd>w !pbcopy<CR><CR>:echo "Copied to clipboard!"<cr>')
 keymap.set("v", "<leader>y", '"+y')
 
+keymap.set("v", ">", ">gv", { noremap = true })
+keymap.set("v", "<", "<gv", { noremap = true })
+
 -- keymap.set("i", "<C-Space>", "<C-x><C-o>")
 -- keymap.set("n", "<leader>ca", "<cmd>lua vim.lsp.buf.code_action()<CR>") -- see available code actions
 

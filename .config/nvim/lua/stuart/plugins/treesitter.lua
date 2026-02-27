@@ -5,7 +5,7 @@ if not ok then
 end
 
 config.setup({
-	ensure_installed = { "go", "typescript", "lua", "markdown", "markdown_inline" },
+	ensure_installed = { "go", "typescript", "lua", "markdown", "markdown_inline", "sql" },
 	highlight = {
 		enable = true,
 		additional_vim_regex_highlighting = false,
